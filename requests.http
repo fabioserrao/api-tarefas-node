@@ -9,7 +9,7 @@ POST http://localhost:3000/tarefas
 Content-Type: application/json
 
 {
-  "titulo": "Estudar Docker Compose"
+  "titulo": "Estudar Docker Compose 2"
 }
 
 ### 4. Atualizar uma tarefa existente (ID 1)
