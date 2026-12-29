@@ -1,6 +1,8 @@
 
 # API REST de Tarefas (Node.js + Docker)
 
+![Preview da Aplicação](docs/preview.png)
+
 ![CI Status](https://github.com)
 
 API simples desenvolvida em Node.js com Express para gerenciamento de tarefas (CRUD em memória), configurada com Docker, Docker Compose e Dev Containers.
