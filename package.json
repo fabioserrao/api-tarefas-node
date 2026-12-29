@@ -1,0 +1,13 @@
+{
+  "name": "api-tarefas-node",
+  "version": "1.0.0",
+  "description": "API REST simples de tarefas com Node.js e Docker",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
