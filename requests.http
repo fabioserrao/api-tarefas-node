@@ -1,0 +1,24 @@
+### 1. Verificar status da API
+GET http://localhost:3000/
+
+### 2. Listar todas as tarefas
+GET http://localhost:3000/tarefas
+
+### 3. Criar uma nova tarefa
+POST http://localhost:3000/tarefas
+Content-Type: application/json
+
+{
+  "titulo": "Estudar Docker Compose"
+}
+
+### 4. Atualizar uma tarefa existente (ID 1)
+PUT http://localhost:3000/tarefas/1
+Content-Type: application/json
+
+{
+  "concluida": false
+}
+
+### 5. Remover uma tarefa (ID 2)
+DELETE http://localhost:3000/tarefas/2
