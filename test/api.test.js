@@ -30,12 +30,20 @@ describe('Testes da API de Tarefas', () => {
     }
   });
 
-  it('GET / deve retornar status 200 e mensagem de boas-vindas', async () => {
+//  it('GET / deve retornar status 200 e mensagem de boas-vindas', async () => {
+//    const res = await fetch(`${baseUrl}/`);
+//    const body = await res.json();
+//    assert.strictEqual(res.status, 200);
+//    assert.ok(body.mensagem);
+//  });
+
+  it('GET / deve retornar status 200 e carregar a interface HTML', async () => {
     const res = await fetch(`${baseUrl}/`);
-    const body = await res.json();
+    const html = await res.text();
     assert.strictEqual(res.status, 200);
-    assert.ok(body.mensagem);
+    assert.ok(html.includes('Minhas Tarefas'));
   });
+
 
   it('POST /tarefas deve criar uma nova tarefa', async () => {
     const res = await fetch(`${baseUrl}/tarefas`, {

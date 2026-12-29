@@ -4,6 +4,7 @@ const path = require('path');
 
 const app = express();
 app.use(express.json());
+app.use(express.static(path.join(__dirname, '..', 'public')));
 
 // Permite usar um arquivo diferente durante os testes
 const DATA_DIR = path.join(__dirname, '..', 'data');
@@ -32,12 +33,12 @@ function salvarTarefas(tarefas) {
   fs.writeFileSync(DATA_FILE, JSON.stringify(tarefas, null, 2));
 }
 
-app.get('/', (req, res) => {
-  res.json({
-    mensagem: 'API de Tarefas com persistência JSON rodando!',
-    rotas: ['/tarefas']
-  });
-});
+//app.get('/', (req, res) => {
+//  res.json({
+//    mensagem: 'API de Tarefas com persistência JSON rodando!',
+//    rotas: ['/tarefas']
+//  });
+//});
 
 app.get('/tarefas', (req, res) => {
   res.json(lerTarefas());
